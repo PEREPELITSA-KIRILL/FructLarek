@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"l":"kz.fructlarek"},{"l":"kz.fructlarek.exception"},{"l":"kz.fructlarek.model"},{"l":"kz.fructlarek.service"},{"l":"kz.fructlarek.util"},{"l":"kz.fructlarek.web"}];updateSearchResults();

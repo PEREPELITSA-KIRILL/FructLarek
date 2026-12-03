@@ -1,0 +1,21 @@
+# Сборка Maven
+target/
+
+# Журналы приложения
+logs/*.log
+
+# Файлы IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# ОС
+.DS_Store
+Thumbs.db
+
+# Служебные файлы
+*.tmp
+*.log
