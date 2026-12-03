@@ -25,7 +25,11 @@ public final class FruitStandServer {
      * @throws IOException если порт занят или сервер не удалось создать
      */
     public FruitStandServer(int port, FruitStandService service) throws IOException {
-        server = HttpServer.create(new InetSocketAddress("localhost", port), 0);
+        String host = System.getenv("SERVER_HOST");
+        InetSocketAddress address = (host == null || host.isBlank())
+                ? new InetSocketAddress(port)
+                : new InetSocketAddress(host, port);
+        server = HttpServer.create(address, 0);
         server.createContext("/", new FruitStandHandler(service));
         server.createContext("/style.css",
                 new StaticResourceHandler("static/style.css", "text/css; charset=UTF-8"));
